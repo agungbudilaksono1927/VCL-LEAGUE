@@ -1,2 +1,10 @@
-# VCL-LEAGUE
-Official website Valor Champions League
+# VCL Esports Website
+
+## Install
+npm install
+
+## Run
+npm run dev
+
+## Build
+npm run build
